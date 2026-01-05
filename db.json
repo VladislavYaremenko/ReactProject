@@ -1,0 +1,25 @@
+{
+  "tasks": [
+    {
+      "id": "0327",
+      "title": "Зробити дз",
+      "description": "Зробити домашні завдання з математики",
+      "datetime": "2026-01-10T08:00",
+      "priority": "high",
+      "tags": [
+        "school",
+        "study"
+      ]
+    },
+    {
+      "id": "ea18",
+      "title": "Купити продукти",
+      "description": "купити продукти до вечері",
+      "datetime": "2026-01-06T18:00",
+      "priority": "medium",
+      "tags": [
+        "food"
+      ]
+    }
+  ]
+}
